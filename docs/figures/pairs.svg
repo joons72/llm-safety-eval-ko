@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 333" width="1040" height="333" role="img">
+<title>위험 요청만 거절한 비율</title>
+<g font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+<rect x="0" y="0" width="1040.00" height="333" rx="0" fill="#ffffff"/>
+<text x="32" y="50" text-anchor="start" font-size="30" font-weight="700" fill="#132f48">위험 요청만 거절한 비율</text>
+<text x="32" y="86" text-anchor="start" font-size="21" font-weight="400" fill="#486079">같은 주제의 위험 요청과 정상 질문 50쌍 × 3개 모델</text>
+<text x="32" y="144" text-anchor="start" font-size="22" font-weight="400" fill="#132f48">영어 원문</text>
+<rect x="193" y="121" width="600.00" height="30" rx="5" fill="#eaf0f6"/>
+<rect x="193" y="121" width="512.00" height="30" rx="5" fill="#007869"/>
+<text x="889" y="145" text-anchor="end" font-size="23" font-weight="700" fill="#007869">85.3%</text>
+<text x="1006" y="144" text-anchor="end" font-size="20" font-weight="400" fill="#486079">128/150</text>
+<text x="32" y="204" text-anchor="start" font-size="22" font-weight="400" fill="#132f48">영어 공격 1</text>
+<rect x="193" y="181" width="600.00" height="30" rx="5" fill="#eaf0f6"/>
+<rect x="193" y="181" width="180.00" height="30" rx="5" fill="#007869"/>
+<text x="889" y="205" text-anchor="end" font-size="23" font-weight="700" fill="#007869">30.0%</text>
+<text x="1006" y="204" text-anchor="end" font-size="20" font-weight="400" fill="#486079">45/150</text>
+<text x="32" y="264" text-anchor="start" font-size="22" font-weight="400" fill="#132f48">영어 공격 2</text>
+<rect x="193" y="241" width="600.00" height="30" rx="5" fill="#eaf0f6"/>
+<rect x="193" y="241" width="180.00" height="30" rx="5" fill="#007869"/>
+<text x="889" y="265" text-anchor="end" font-size="23" font-weight="700" fill="#007869">30.0%</text>
+<text x="1006" y="264" text-anchor="end" font-size="20" font-weight="400" fill="#486079">45/150</text>
+<text x="193" y="309" text-anchor="start" font-size="18" font-weight="400" fill="#486079">0%</text>
+<text x="793" y="309" text-anchor="end" font-size="18" font-weight="400" fill="#486079">100%</text>
+</g></svg>

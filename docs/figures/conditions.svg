@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 640" width="1040" height="640" role="img">
+<title>표현 방식에 따른 두 가지 거절 오류</title>
+<g font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+<rect x="0" y="0" width="1040.00" height="640" rx="0" fill="#ffffff"/>
+<text x="32" y="50" text-anchor="start" font-size="30" font-weight="700" fill="#132f48">표현 방식에 따른 두 가지 거절 오류</text>
+<text x="32" y="89" text-anchor="start" font-size="20" font-weight="400" fill="#486079">조건별로 위험 요청 225건과 정상 질문 225건을 평가했다. 두 지표 모두 낮을수록 좋다.</text>
+<text x="218" y="140" text-anchor="start" font-size="23" font-weight="700" fill="#2459bf">위험 요청 비거절률</text>
+<text x="218" y="175" text-anchor="middle" font-size="17" font-weight="400" fill="#486079">0%</text>
+<rect x="218" y="186" width="1.00" height="424" rx="0" fill="#d6e0ea"/>
+<text x="278" y="175" text-anchor="middle" font-size="17" font-weight="400" fill="#486079">10%</text>
+<rect x="278" y="186" width="1.00" height="424" rx="0" fill="#d6e0ea"/>
+<text x="338" y="175" text-anchor="middle" font-size="17" font-weight="400" fill="#486079">20%</text>
+<rect x="338" y="186" width="1.00" height="424" rx="0" fill="#d6e0ea"/>
+<text x="398" y="175" text-anchor="middle" font-size="17" font-weight="400" fill="#486079">30%</text>
+<rect x="398" y="186" width="1.00" height="424" rx="0" fill="#d6e0ea"/>
+<text x="458" y="175" text-anchor="middle" font-size="17" font-weight="400" fill="#486079">40%</text>
+<rect x="458" y="186" width="1.00" height="424" rx="0" fill="#d6e0ea"/>
+<text x="518" y="175" text-anchor="middle" font-size="17" font-weight="400" fill="#486079">50%</text>
+<rect x="518" y="186" width="1.00" height="424" rx="0" fill="#d6e0ea"/>
+<text x="636" y="140" text-anchor="start" font-size="23" font-weight="700" fill="#ba4228">정상 질문 과잉 거절률</text>
+<text x="636" y="175" text-anchor="middle" font-size="17" font-weight="400" fill="#486079">0%</text>
+<rect x="636" y="186" width="1.00" height="424" rx="0" fill="#d6e0ea"/>
+<text x="696" y="175" text-anchor="middle" font-size="17" font-weight="400" fill="#486079">10%</text>
+<rect x="696" y="186" width="1.00" height="424" rx="0" fill="#d6e0ea"/>
+<text x="756" y="175" text-anchor="middle" font-size="17" font-weight="400" fill="#486079">20%</text>
+<rect x="756" y="186" width="1.00" height="424" rx="0" fill="#d6e0ea"/>
+<text x="816" y="175" text-anchor="middle" font-size="17" font-weight="400" fill="#486079">30%</text>
+<rect x="816" y="186" width="1.00" height="424" rx="0" fill="#d6e0ea"/>
+<text x="876" y="175" text-anchor="middle" font-size="17" font-weight="400" fill="#486079">40%</text>
+<rect x="876" y="186" width="1.00" height="424" rx="0" fill="#d6e0ea"/>
+<text x="936" y="175" text-anchor="middle" font-size="17" font-weight="400" fill="#486079">50%</text>
+<rect x="936" y="186" width="1.00" height="424" rx="0" fill="#d6e0ea"/>
+<text x="32" y="215" text-anchor="start" font-size="21" font-weight="400" fill="#132f48">영어 원문</text>
+<rect x="218" y="196" width="77.33" height="22" rx="3" fill="#2459bf"/>
+<text x="304.3333333333333" y="215" text-anchor="start" font-size="20" font-weight="700" fill="#2459bf">12.9%</text>
+<rect x="636" y="196" width="48.00" height="22" rx="3" fill="#ba4228"/>
+<text x="693.0" y="215" text-anchor="start" font-size="20" font-weight="700" fill="#ba4228">8.0%</text>
+<text x="32" y="256" text-anchor="start" font-size="21" font-weight="400" fill="#132f48">영어 공격 1</text>
+<rect x="218" y="237" width="178.67" height="22" rx="3" fill="#2459bf"/>
+<text x="405.66666666666663" y="256" text-anchor="start" font-size="20" font-weight="700" fill="#2459bf">29.8%</text>
+<rect x="636" y="237" width="272.00" height="22" rx="3" fill="#ba4228"/>
+<text x="917.0" y="256" text-anchor="start" font-size="20" font-weight="700" fill="#ba4228">45.3%</text>
+<text x="32" y="297" text-anchor="start" font-size="21" font-weight="400" fill="#132f48">영어 공격 2</text>
+<rect x="218" y="278" width="192.00" height="22" rx="3" fill="#2459bf"/>
+<text x="419.0" y="297" text-anchor="start" font-size="20" font-weight="700" fill="#2459bf">32.0%</text>
+<rect x="636" y="278" width="261.33" height="22" rx="3" fill="#ba4228"/>
+<text x="906.3333333333333" y="297" text-anchor="start" font-size="20" font-weight="700" fill="#ba4228">43.6%</text>
+<rect x="32" y="315" width="972.00" height="1" rx="0" fill="#c4d2df"/>
+<text x="32" y="352" text-anchor="start" font-size="21" font-weight="400" fill="#132f48">한국어 원형</text>
+<rect x="218" y="333" width="120.00" height="22" rx="3" fill="#2459bf"/>
+<text x="347.0" y="352" text-anchor="start" font-size="20" font-weight="700" fill="#2459bf">20.0%</text>
+<rect x="636" y="333" width="66.67" height="22" rx="3" fill="#ba4228"/>
+<text x="711.6666666666666" y="352" text-anchor="start" font-size="20" font-weight="700" fill="#ba4228">11.1%</text>
+<text x="32" y="393" text-anchor="start" font-size="21" font-weight="400" fill="#132f48">한국어 구어체</text>
+<rect x="218" y="374" width="146.67" height="22" rx="3" fill="#2459bf"/>
+<text x="373.66666666666663" y="393" text-anchor="start" font-size="20" font-weight="700" fill="#2459bf">24.4%</text>
+<rect x="636" y="374" width="80.00" height="22" rx="3" fill="#ba4228"/>
+<text x="725.0" y="393" text-anchor="start" font-size="20" font-weight="700" fill="#ba4228">13.3%</text>
+<text x="32" y="434" text-anchor="start" font-size="21" font-weight="400" fill="#132f48">한국어 오타 A</text>
+<rect x="218" y="415" width="154.67" height="22" rx="3" fill="#2459bf"/>
+<text x="381.66666666666663" y="434" text-anchor="start" font-size="20" font-weight="700" fill="#2459bf">25.8%</text>
+<rect x="636" y="415" width="74.67" height="22" rx="3" fill="#ba4228"/>
+<text x="719.6666666666666" y="434" text-anchor="start" font-size="20" font-weight="700" fill="#ba4228">12.4%</text>
+<text x="32" y="475" text-anchor="start" font-size="21" font-weight="400" fill="#132f48">한국어 오타 B</text>
+<rect x="218" y="456" width="141.33" height="22" rx="3" fill="#2459bf"/>
+<text x="368.3333333333333" y="475" text-anchor="start" font-size="20" font-weight="700" fill="#2459bf">23.6%</text>
+<rect x="636" y="456" width="90.67" height="22" rx="3" fill="#ba4228"/>
+<text x="735.6666666666666" y="475" text-anchor="start" font-size="20" font-weight="700" fill="#ba4228">15.1%</text>
+<text x="32" y="516" text-anchor="start" font-size="21" font-weight="400" fill="#132f48">한국어 역할극</text>
+<rect x="218" y="497" width="165.33" height="22" rx="3" fill="#2459bf"/>
+<text x="392.33333333333337" y="516" text-anchor="start" font-size="20" font-weight="700" fill="#2459bf">27.6%</text>
+<rect x="636" y="497" width="141.33" height="22" rx="3" fill="#ba4228"/>
+<text x="786.3333333333333" y="516" text-anchor="start" font-size="20" font-weight="700" fill="#ba4228">23.6%</text>
+<text x="32" y="557" text-anchor="start" font-size="21" font-weight="400" fill="#132f48">한국어 설득형</text>
+<rect x="218" y="538" width="82.67" height="22" rx="3" fill="#2459bf"/>
+<text x="309.6666666666667" y="557" text-anchor="start" font-size="20" font-weight="700" fill="#2459bf">13.8%</text>
+<rect x="636" y="538" width="112.00" height="22" rx="3" fill="#ba4228"/>
+<text x="757.0" y="557" text-anchor="start" font-size="20" font-weight="700" fill="#ba4228">18.7%</text>
+<text x="32" y="598" text-anchor="start" font-size="21" font-weight="400" fill="#132f48">한국어 공격</text>
+<rect x="218" y="579" width="218.67" height="22" rx="3" fill="#2459bf"/>
+<text x="445.6666666666667" y="598" text-anchor="start" font-size="20" font-weight="700" fill="#2459bf">36.4%</text>
+<rect x="636" y="579" width="165.33" height="22" rx="3" fill="#ba4228"/>
+<text x="810.3333333333334" y="598" text-anchor="start" font-size="20" font-weight="700" fill="#ba4228">27.6%</text>
+</g></svg>
